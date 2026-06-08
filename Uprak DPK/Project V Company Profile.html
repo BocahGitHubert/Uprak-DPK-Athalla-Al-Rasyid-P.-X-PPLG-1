@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<!--
+  Project V — Company Profile
+-->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Project V Studio Game Dari Tangsel" />
+  <title>Project V</title>
+
+  <!-- Font: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="Project V.css" />
+</head>
+
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────────── -->
+  <nav role="navigation" aria-label="Navigasi utama">
+    <div class="nav-inner">
+      <a href="#" class="logo">Project<em>.</em>V</a>
+
+      <ul class="nav-links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#team">Tim</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+
+      <button
+        class="burger"
+        id="burger"
+        aria-label="Buka menu"
+        aria-expanded="false"
+        aria-controls="mob-nav"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <nav id="mob-nav" class="mobile-nav" aria-label="Menu mobile">
+    <a href="#about"   onclick="closeMob()">Tentang</a>
+    <a href="#games"   onclick="closeMob()">Games</a>
+    <a href="#team"    onclick="closeMob()">Tim</a>
+    <a href="#contact" onclick="closeMob()">Kontak</a>
+  </nav>
+
+
+  <!-- ── Hero ────────────────────────────────────────────────── -->
+  <section class="hero" id="top" aria-label="Hero">
+    <div class="hero-left">
+      <h1>
+        Kami bikin<br>
+        game yang<br>
+        <span>orang cintai.</span>
+      </h1>
+    </div>
+    <div class="hero-right">
+      <p>
+        Project V adalah studio indie dari Tangsel. Sejak 2026 kami buat
+        game yang punya cerita, karakter, dan dunia yang terasa hidup —
+        Realistis.
+      </p>
+      <dl class="hero-meta">
+        <div>
+          <dt>Berdiri</dt>
+          <dd>2026</dd>
+        </div>
+        <div>
+          <dt>Karyawan</dt>
+          <dd>67+</dd>
+        </div>
+        <div>
+          <dt>Game Rilis</dt>
+          <dd>6</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+
+  <!-- ── About ───────────────────────────────────────────────── -->
+  <section id="about" class="about" aria-label="Tentang kami">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="section-head">
+            <h2>Tentang Studio</h2>
+          </div>
+          <p>
+            Awalnya kami cuma empat orang di warnet tangsel yang suka banget
+            bikin game kecil-kecilan tengah malam. Sekarang tim kita sudah lebih besar,
+            tapi cara kerjanya sama — kami mulai dari cerita dulu, baru
+            pembuatan gamenya.
+          </p>
+          <p>
+            Game kami sudah dimainkan di lebih dari 80 negara. Tapi yang paling
+            bikin kami bangga adalah pesan dari pemain yang bilang karakter
+            buatan kami terasa seperti nyata.
+          </p>
+        </div>
+
+        <div class="values reveal reveal-d1">
+          <div class="value">
+            <h3>Cerita di atas segalanya</h3>
+            <p>Setiap game punya konflik yang terasa nyata, bukan hanya latar belakang dekoratif.</p>
+          </div>
+          <div class="value">
+            <h3>Kecil tapi terfokus</h3>
+            <p>Kami tidak coba bikin segalanya. Kami bikin satu hal dengan sangat baik.</p>
+          </div>
+          <div class="value">
+            <h3>Jujur ke komunitas</h3>
+            <p>Kalau ada bug, kami ngomong langsung. Kalau game butuh waktu lebih, kami bilang.</p>
+          </div>
+          <div class="value">
+            <h3>Dibuat di Indonesia</h3>
+            <p>Budaya lokal masuk ke dalam game kami — dari referensi visual, musik, sampai narasi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+
+  <!-- ── Gamenya ────────────────────────────────────────────────── -->
+  <section id="games" class="games" aria-label="Daftar game">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Game Kami</h2>
+        <span class="count">6 judul</span>
+      </div>
+
+      <ul class="games-list reveal reveal-d1" role="list">
+        <li class="game-row" role="listitem" tabindex="0">
+          <span class="game-num">01</span>
+          <div class="game-info">
+            <h3>Misteri Kampung Jeko</h3>
+            <p>Horror, single-player, 3D</p>
+          </div>
+          <div class="game-tags">
+            <span class="tag">PC</span>
+            <span class="tag">PS5</span>
+            <span class="tag">2026</span>
+          </div>
+        </li>
+        <li class="game-row" role="listitem" tabindex="0">
+          <span class="game-num">02</span>
+          <div class="game-info">
+            <h3>Low Tier God</h3>
+            <p>Adventure point-and-click, set di dunia Fantasi</p>
+          </div>
+          <div class="game-tags">
+            <span class="tag">PC</span>
+            <span class="tag">Mac</span>
+            <span class="tag">2026</span>
+          </div>
+        </li>
+        <li class="game-row" role="listitem" tabindex="0">
+          <span class="game-num">03</span>
+          <div class="game-info">
+            <h3>Shooter McCock</h3>
+            <p>Action co-op, realistis, untuk 2–4 pemain</p>
+          </div>
+          <div class="game-tags">
+            <span class="tag">PC</span>
+            <span class="tag">Mobile</span>
+            <span class="tag">2026</span>
+          </div>
+        </li>
+        <li class="game-row" role="listitem" tabindex="0">
+          <span class="game-num">04</span>
+          <div class="game-info">
+            <h3>Below Zero</h3>
+            <p>Sci-fi exploration, prosedural, multiplayer sampai 4 orang</p>
+          </div>
+          <div class="game-tags">
+            <span class="tag">PC</span>
+            <span class="tag">2026</span>
+          </div>
+        </li>
+        <li class="game-row" role="listitem" tabindex="0">
+          <span class="game-num">05</span>
+          <div class="game-info">
+            <h3>Cincin Elden</h3>
+            <p>MMORPG sulit, rage game, update rutin</p>
+          </div>
+          <div class="game-tags">
+            <span class="tag">PS5</span>
+            <span class="tag">PC</span>
+            <span class="tag">2026</span>
+          </div>
+        </li>
+        <li class="game-row" role="listitem" tabindex="0">
+          <span class="game-num">06</span>
+          <div class="game-info">
+            <h3>Our Story In June</h3>
+            <p>Cerita romansa narrative, terinspirasi dari sebuah novel</p>
+          </div>
+          <div class="game-tags">
+            <span class="tag">Mobile</span>
+            <span class="tag">2026</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- ── Team ─────────────────────────────────────────────────── -->
+  <section id="team" class="team" aria-label="Tim inti">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Tim Inti</h2>
+      </div>
+
+      <div class="team-grid">
+        <article class="member reveal">
+          <div class="member-avatar" aria-hidden="true">AR</div>
+          <h3>Athalla Rasyid</h3>
+          <p class="member-role">CEO & Co-founder</p>
+          <p>Mulai Project V dari nol. Awalnya di narrative design sebelum beralih jadi produser.</p>
+        </article>
+
+        <article class="member reveal reveal-d1">
+          <div class="member-avatar" aria-hidden="true">AP</div>
+          <h3>Arthur Pendragon</h3>
+          <p class="member-role">CTO</p>
+          <p>Pegang semua bagian teknis. hobi banget optimasi — selisih 2ms pun bakal notice.</p>
+        </article>
+
+        <article class="member reveal reveal-d2">
+          <div class="member-avatar" aria-hidden="true">MO</div>
+          <h3>Mike Oxmaul</h3>
+          <p class="member-role">Creative Director</p>
+          <p>Nulis hampir semua skrip untuk Project V. Kalau ada karakter yang terasa hidup, ini pembuatnya.</p>
+        </article>
+
+        <article class="member reveal reveal-d3">
+          <div class="member-avatar" aria-hidden="true">L</div>
+          <h3>Lucy</h3>
+          <p class="member-role">Head of Studio</p>
+          <p>Jaga supaya semua bagian studio gak ancur. Tanpanya, bakalan banyak game yang belum rilis.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── Contact ──────────────────────────────────────────────── -->
+  <section id="contact" class="contact" aria-label="Kontak">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="section-head">
+            <h2>Ayo Ngobrol Tentang game</h2>
+          </div>
+          <p>
+            Mau kolaborasi, interview, atau cuma mau ngobrol santai soal game?
+            Kami bales email dengan cepat, biasanya dalam satu hari kerja.
+          </p>
+          <address style="font-style:normal">
+            <p class="contact-detail"><strong>Email</strong><br>ProjectV@gmail.com</p>
+            <p class="contact-detail"><strong>Kantor</strong><br>Jl. Siliwangi Nomor 21, Tanggerang Selatan</p>
+            <p class="contact-detail"><strong>Jam Kerja</strong><br>Senin – Jumat, 09.00–17.00 WIB</p>
+          </address>
+        </div>
+
+        <div class="reveal reveal-d1">
+          <form class="form" action="#" method="post" onsubmit="handleForm(event)" aria-label="Formulir kontak">
+            <div class="form-row">
+              <div class="field">
+                <label for="fn">Nama</label>
+                <input type="text" id="fn" name="name" placeholder="Nama kamu" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="fe">Email</label>
+                <input type="email" id="fe" name="email" placeholder="email@kamu.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="fs">Keperluan</label>
+              <input type="text" id="fs" name="subject" placeholder="Apa yang mau kamu obrolin?" />
+            </div>
+            <div class="field">
+              <label for="fm">Pesan</label>
+              <textarea id="fm" name="message" placeholder="Cerita di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn" id="submit-btn">Kirim pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── Footer ───────────────────────────────────────────────── -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <small>&copy; 2026 Project V Studio. Tangsel, Indonesia.</small>
+      <ul class="footer-links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#contact">Kontak</a></li>
+        <li><a href="#">Karir</a></li>
+      </ul>
+    </div>
+  </footer>
+
+
+  <script>
+    /* ── Mobile nav ─────────────────────────────────────────── */
+    const burger = document.getElementById('burger');
+    const mobNav = document.getElementById('mob-nav');
+
+    burger.addEventListener('click', () => {
+      const open = mobNav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open);
+    });
+
+    function closeMob() {
+      mobNav.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+
+    const revealEls = document.querySelectorAll('.reveal');
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('show');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealEls.forEach(el => io.observe(el));
+
+    function handleForm(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      btn.textContent = 'Terkirim ✓';
+      btn.disabled = true;
+      btn.style.background = '#3a6b45';
+      setTimeout(() => {
+        btn.textContent = 'Kirim pesan';
+        btn.disabled = false;
+        btn.style.background = '';
+        e.target.reset();
+      }, 3000);
+    }
+  </script>
+
+</body>
+</html>
